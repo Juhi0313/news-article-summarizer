@@ -48,7 +48,7 @@ root = tk.Tk()
 root.title("News Article Summarizer")
 root.geometry('1200x700')
 
-# Title
+
 tlabel = tk.Label(root, text="Title")
 tlabel.grid(row=0, column=0, sticky="w")
 title = tk.Text(root, height=1, width=140, bg='#dddddd', state='disabled')
@@ -60,31 +60,30 @@ alabel.grid(row=1, column=0, sticky="w")
 author = tk.Text(root, height=1, width=140, bg='#dddddd', state='disabled')
 author.grid(row=1, column=1)
 
-# Publication Date
+
 plabel = tk.Label(root, text="Publication Date")
 plabel.grid(row=2, column=0, sticky="w")
 publication = tk.Text(root, height=1, width=140, bg='#dddddd', state='disabled')
 publication.grid(row=2, column=1)
 
-# Summary
+
 slabel = tk.Label(root, text="Summary")
 slabel.grid(row=3, column=0, sticky="nw")
 summary = tk.Text(root, height=10, width=140, bg='#dddddd', state='disabled')
 summary.grid(row=3, column=1)
 
-# Sentiment Analysis
 salabel = tk.Label(root, text="Sentiment Analysis")
 salabel.grid(row=4, column=0, sticky="nw")
 sentiment = tk.Text(root, height=5, width=140, bg='#dddddd', state='disabled')
 sentiment.grid(row=4, column=1)
 
-# URL
+
 ulabel = tk.Label(root, text="URL")
 ulabel.grid(row=5, column=0, sticky="w")
 utext = tk.Text(root, height=1, width=140)
 utext.grid(row=5, column=1)
 
-# Summarize Button
+
 btn = tk.Button(root, text="Summarize", command=summarize)
 btn.grid(row=6, column=1, pady=10)
 
